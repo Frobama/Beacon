@@ -32,7 +32,7 @@ final, escribir el postmortem. Beacon automatiza ese ciclo completo.
 
 Microservicios, donde cada uno tiene su propio lenguaje y su propia base de datos.
 
-![Diagrama de arquitectura de Beacon: el frontend se comunica por GraphQL con el orquestador, que usa gRPC hacia Alertas e Incidentes, NATS hacia Notificaciones y REST hacia el servidor MCP, que accede a la API de Kubernetes.](docs/arquitectura.png)
+![Diagrama de arquitectura de Beacon: el frontend se comunica por GraphQL con el orquestador, que usa gRPC hacia Alertas e Incidentes, NATS hacia Notificaciones y REST hacia el servidor MCP, que accede a la API de Kubernetes.](arquitectura.png)
 
 | Componente | Tecnología | Función |
 |---|---|---|
